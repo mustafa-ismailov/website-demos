@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Symbolbild Kuchen und Waffeln">
+  <rect width="800" height="600" fill="#FAF6F0"/>
+  <rect x="0" y="355" width="800" height="245" fill="#E6D5C3"/>
+  <!-- Stoneware plate -->
+  <ellipse cx="400" cy="415" rx="225" ry="95" fill="#D5C4B2"/>
+  <ellipse cx="400" cy="405" rx="220" ry="90" fill="#FFFFFF"/>
+  <!-- Golden waffle -->
+  <rect x="265" y="330" width="165" height="120" rx="18" fill="#D99B52" transform="rotate(-6 347 390)"/>
+  <g stroke="#B87A35" stroke-width="4" opacity="0.7" transform="rotate(-6 347 390)">
+    <line x1="295" y1="342" x2="295" y2="438"/>
+    <line x1="330" y1="342" x2="330" y2="438"/>
+    <line x1="365" y1="342" x2="365" y2="438"/>
+    <line x1="400" y1="342" x2="400" y2="438"/>
+    <line x1="277" y1="365" x2="418" y2="365"/>
+    <line x1="277" y1="395" x2="418" y2="395"/>
+    <line x1="277" y1="425" x2="418" y2="425"/>
+  </g>
+  <!-- Cake slice -->
+  <polygon points="445,425 565,375 565,315 445,355" fill="#7C523B"/>
+  <polygon points="445,355 565,315 515,285 415,320" fill="#F4E9DC"/>
+  <polygon points="445,355 565,315 565,330 445,370" fill="#C26D4E"/>
+  <!-- Powdered sugar / berries -->
+  <circle cx="345" cy="365" r="14" fill="#C26D4E"/>
+  <circle cx="368" cy="378" r="11" fill="#5E7361"/>
+  <circle cx="330" cy="382" r="9" fill="#A65639"/>
+</svg>

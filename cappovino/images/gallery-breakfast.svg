@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Symbolbild Frühstück">
+  <rect width="800" height="600" fill="#F2EAE0"/>
+  <rect x="0" y="340" width="800" height="260" fill="#DFCBB5"/>
+  <!-- Plate -->
+  <ellipse cx="370" cy="410" rx="195" ry="88" fill="#E8DDD0"/>
+  <ellipse cx="370" cy="402" rx="190" ry="84" fill="#FFFFFF"/>
+  <ellipse cx="370" cy="402" rx="145" ry="62" fill="#FAF6F0"/>
+  <!-- Croissant / Brötchen -->
+  <ellipse cx="330" cy="395" rx="72" ry="42" fill="#D59B5A" transform="rotate(-12 330 395)"/>
+  <ellipse cx="325" cy="388" rx="64" ry="34" fill="#E3AE6E" transform="rotate(-12 325 388)"/>
+  <path d="M295 375 Q325 368 355 380" stroke="#B67B3E" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Jam bowl -->
+  <circle cx="445" cy="395" r="36" fill="#F5EFE6" stroke="#D7C7B6" stroke-width="3"/>
+  <circle cx="445" cy="395" r="26" fill="#C26D4E"/>
+  <circle cx="438" cy="389" r="5" fill="#DF9377"/>
+  <!-- Coffee cup -->
+  <circle cx="620" cy="330" r="68" fill="#FFFFFF" stroke="#E2D6C8" stroke-width="3"/>
+  <circle cx="620" cy="330" r="50" fill="#6F4E37"/>
+  <path d="M602 328 Q620 308 638 328 Q620 348 602 328 Z" fill="#EBDCCB"/>
+  <path d="M685 322 Q712 322 712 336 Q712 350 685 350" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <!-- Fresh sage leaf accent -->
+  <path d="M180 315 C195 275 235 270 245 295 C225 315 200 322 180 315 Z" fill="#5E7361"/>
+</svg>

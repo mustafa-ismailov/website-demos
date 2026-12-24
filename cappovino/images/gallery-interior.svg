@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Symbolbild Café-Atmosphäre">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#E8DDD0"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F2EAE0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <polygon points="0,0 520,0 320,600 0,600" fill="url(#sun)"/>
+  <!-- Window frame -->
+  <rect x="60" y="55" width="210" height="280" rx="14" fill="#FBF8F3" stroke="#D7C7B6" stroke-width="6"/>
+  <line x1="165" y1="55" x2="165" y2="335" stroke="#D7C7B6" stroke-width="4"/>
+  <line x1="60" y1="195" x2="270" y2="195" stroke="#D7C7B6" stroke-width="4"/>
+  <!-- Potted plant -->
+  <ellipse cx="640" cy="460" rx="45" ry="12" fill="#D5C5B4"/>
+  <path d="M605 385 L675 385 L662 458 L618 458 Z" fill="#C26D4E"/>
+  <path d="M640 385 C625 320 585 300 570 325 C595 340 620 355 640 385 Z" fill="#5E7361"/>
+  <path d="M640 385 C655 310 695 295 710 320 C685 335 660 355 640 385 Z" fill="#485B4B"/>
+  <path d="M640 385 C635 300 645 265 660 270 C655 305 648 345 640 385 Z" fill="#6F8672"/>
+  <!-- Wooden café table -->
+  <ellipse cx="380" cy="475" rx="185" ry="38" fill="#D3B99F"/>
+  <rect x="366" y="475" width="28" height="125" fill="#8C674E"/>
+  <ellipse cx="380" cy="465" rx="185" ry="36" fill="#C7A687"/>
+  <!-- Two coffee cups on table -->
+  <ellipse cx="325" cy="458" rx="30" ry="10" fill="#FBF8F3"/>
+  <path d="M302 432 Q325 440 348 432 L344 456 Q325 462 306 456 Z" fill="#FFFFFF"/>
+  <ellipse cx="325" cy="432" rx="23" ry="7" fill="#6F4E37"/>
+  <ellipse cx="430" cy="462" rx="28" ry="9" fill="#FBF8F3"/>
+  <path d="M408 438 Q430 446 452 438 L448 460 Q430 465 412 460 Z" fill="#C26D4E"/>
+  <ellipse cx="430" cy="438" rx="22" ry="6.5" fill="#7D583E"/>
+</svg>
