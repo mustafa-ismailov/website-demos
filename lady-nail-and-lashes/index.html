@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lady Nail &amp; Lashes – Nagelstudio &amp; Beauty in Meschede (Website-Konzept)</title>
+  <meta name="description" content="Unabhängiges Website-Konzept für Lady Nail &amp; Lashes in Meschede (Zeughausstraße 4). Nageldesign, Wimpern, ruhige Studioatmosphäre und direkter Kontakt per Telefon oder WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F8F5F0">
+
+  <!-- Open Graph Metadata (Demo Concept) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Lady Nail &amp; Lashes – Website-Konzept">
+  <meta property="og:title" content="Lady Nail &amp; Lashes – Nagelstudio &amp; Beauty in Meschede">
+  <meta property="og:description" content="Unverbindliche Website-Konzeptvorschau für Lady Nail &amp; Lashes in der Zeughausstraße 4, 59872 Meschede.">
+  <meta property="og:image" content="src/assets/images/hero-nails.webp">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="src/assets/favicon.svg">
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- Modular CSS Architecture -->
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/sections.css">
+
+  <!-- LocalBusiness Structured Data (Verified Public Facts Only) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NailSalon",
+      "name": "Lady Nail & Lashes",
+      "telephone": "+49 1520 1876084",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Zeughausstraße 4",
+        "postalCode": "59872",
+        "addressLocality": "Meschede",
+        "addressCountry": "DE"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+  <!-- Transparent Demo Disclosure Banner -->
+  <div class="demo-banner" role="note" aria-label="Hinweis zum Demo-Status">
+    <div class="demo-banner__inner">
+      <span class="demo-banner__badge">Konzept-Demo</span>
+      <span class="demo-banner__text">
+        Unabhängiger Gestaltungsentwurf — nicht die offizielle Website von Lady Nail &amp; Lashes. Leistungen, Zeiten &amp; Bilder dienen der Vorschau bis zur Freigabe durch das Studio.
+      </span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Lady Nail &amp; Lashes – Zurück nach oben">
+        <span class="brand__monogram" aria-hidden="true">L</span>
+        <span class="brand__text">
+          <span class="brand__name">Lady Nail &amp; Lashes</span>
+          <span class="brand__sub">Meschede</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <ul class="nav-desktop__list">
+          <li><a class="nav-desktop__link" href="#behandlungen">Behandlungen</a></li>
+          <li><a class="nav-desktop__link" href="#galerie">Galerie</a></li>
+          <li><a class="nav-desktop__link" href="#studio">Das Studio</a></li>
+          <li><a class="nav-desktop__link" href="#bewertungen">Bewertungen</a></li>
+          <li><a class="nav-desktop__link" href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a href="#termin" class="btn btn--primary btn--sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Termin anfragen
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Navigationsmenü öffnen"
+        aria-controls="mobile-drawer"
+        aria-expanded="false"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Accessible Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div class="mobile-drawer__head">
+      <span class="brand">
+        <span class="brand__monogram" aria-hidden="true">L</span>
+        <span class="brand__text">
+          <span class="brand__name">Lady Nail &amp; Lashes</span>
+          <span class="brand__sub">Meschede</span>
+        </span>
+      </span>
+      <button type="button" class="mobile-drawer__close" id="drawer-close" aria-label="Menü schließen">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Mobile Seitennavigation">
+      <a class="mobile-drawer__link" href="#behandlungen">Behandlungen</a>
+      <a class="mobile-drawer__link" href="#galerie">Galerie</a>
+      <a class="mobile-drawer__link" href="#studio">Das Studio</a>
+      <a class="mobile-drawer__link" href="#bewertungen">Bewertungen</a>
+      <a class="mobile-drawer__link" href="#kontakt">Kontakt &amp; Anfahrt</a>
+    </nav>
+
+    <div class="mobile-drawer__actions">
+      <a
+        href="https://wa.me/4915201876084"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--primary btn--full"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        Per WhatsApp anfragen
+      </a>
+      <a href="tel:+4915201876084" class="btn btn--secondary btn--full">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        +49 1520 1876084
+      </a>
+    </div>
+
+    <p class="mobile-drawer__meta">
+      Zeughausstraße 4, 59872 Meschede<br>
+      Unverbindliches Website-Konzept
+    </p>
+  </aside>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         A. HERO SECTION
+         ==================================================================== -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Zeughausstraße 4 · 59872 Meschede</span>
+          <h1 class="hero__title" id="hero-heading">Lady Nail &amp; Lashes</h1>
+          <p class="hero__subtitle">Nagelstudio &amp; Beauty in ruhiger, gepflegter Atmosphäre.</p>
+          <p class="hero__text">
+            Ein stilvoller Ort für sorgfältige Nagelpflege, individuelle Ästhetik und bewusste Entspannung im Zentrum von Meschede. Vereinbaren Sie Ihren persönlichen Termin direkt telefonisch oder unkompliziert per WhatsApp.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              href="https://wa.me/4915201876084"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Termin per WhatsApp
+            </a>
+            <a href="#behandlungen" class="btn btn--secondary">Behandlungen ansehen</a>
+          </div>
+
+          <div class="hero__secondary-link">
+            <a href="#galerie" class="text-link">
+              Impressionen in der Galerie entdecken
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="hero__facts" aria-label="Bestätigte Basisinformationen">
+            <div>
+              <span class="hero-fact__label">Öffentliche Bewertung</span>
+              <span class="hero-fact__value">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+                </svg>
+                5,0 / 5 (ca. 40 Bewertungen)
+              </span>
+            </div>
+            <div>
+              <span class="hero-fact__label">Direktkontakt</span>
+              <a href="tel:+4915201876084" class="hero-fact__value">+49 1520 1876084</a>
+            </div>
+            <div>
+              <span class="hero-fact__label">Standort</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Zeughausstra%C3%9Fe+4%2C+59872+Meschede"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-fact__value"
+              >
+                Meschede Zentrum
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__media-wrap">
+            <div class="hero__frame-backdrop" aria-hidden="true"></div>
+            <div class="hero__media">
+              <img
+                src="src/assets/images/hero-nails.webp"
+                alt="Redaktionelles Symbolbild: Gepflegte Hände mit hochglänzender Maniküre in gedämpftem Altrosa auf hellem Leinen und Travertin"
+                width="880"
+                height="1100"
+                class="hero__image"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <span class="photo-caption-tag">Symbolbild · Konzeptvorschau</span>
+            </div>
+          </div>
+          <div class="hero__visual-note">
+            <span>Gestaltungsvorschau für Original-Studiofotografie</span>
+            <span>Meschede</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Ethos Hairline Strip -->
+    <section class="ethos-band" aria-label="Wofür das Studio geschätzt wird">
+      <div class="container">
+        <ul class="ethos-band__grid">
+          <li class="ethos-item reveal">
+            <span class="ethos-item__num">01</span>
+            <h2 class="ethos-item__title">Sauberkeit &amp; Hygiene</h2>
+            <p class="ethos-item__desc">Ein gepflegtes, hygienisches Umfeld bildet die Grundlage jeder Behandlung.</p>
+          </li>
+          <li class="ethos-item reveal">
+            <span class="ethos-item__num">02</span>
+            <h2 class="ethos-item__title">Präzise Umsetzung</h2>
+            <p class="ethos-item__desc">Sorgfältige, detailverliebte Arbeit mit Blick für klare Formen und feine Übergänge.</p>
+          </li>
+          <li class="ethos-item reveal">
+            <span class="ethos-item__num">03</span>
+            <h2 class="ethos-item__title">Individuelle Wünsche</h2>
+            <p class="ethos-item__desc">Aufmerksame Abstimmung auf Stil, Alltag und persönliche Vorlieben jeder Kundin.</p>
+          </li>
+          <li class="ethos-item reveal">
+            <span class="ethos-item__num">04</span>
+            <h2 class="ethos-item__title">Ruhige Atmosphäre</h2>
+            <p class="ethos-item__desc">Freundlicher Empfang und ein einladendes Ambiente für eine angenehme Auszeit.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         B. TREATMENTS SECTION
+         ==================================================================== -->
+    <section class="treatments" id="behandlungen" aria-labelledby="treatments-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Behandlungen · Konzeptstruktur</span>
+            <h2 class="section-heading" id="treatments-heading">
+              Übersichtliche <em>Pflegebereiche</em>
+            </h2>
+            <p class="section-lead">
+              Eine ruhige, klar strukturierte Darstellung ermöglicht es Besucherinnen, passende Behandlungen auf einen Blick zu entdecken — ohne überladene Preislisten.
+            </p>
+          </div>
+          <span class="status-tag">Inhalte &amp; Preise zur Bestätigung</span>
+        </div>
+
+        <div class="notice-box treatments__notice reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <div>
+            <strong>Transparenzhinweis zur Demo-Struktur:</strong> Die folgenden Bereiche basieren ausschließlich auf dem Studionamen sowie öffentlichen Brancheneintrags-Hinweisen. Das vollständige Behandlungsmenü, exakte Techniken, Behandlungsdauern und verbindliche Preise sind bewusst als <strong>editierbare Platzhalter</strong> markiert und werden erst nach persönlicher Freigabe durch Lady Nail &amp; Lashes eingetragen.
+          </div>
+        </div>
+
+        <div class="treatments__grid">
+          <!-- Treatment 01 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img
+                src="src/assets/images/treatment-nails.webp"
+                alt="Redaktionelles Symbolbild: Gepflegte Hände mit zartem milchig-roséfarbenem Nageldesign auf Travertin"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="treatment-card__img"
+              >
+              <span class="photo-caption-tag">Symbolbild</span>
+            </div>
+            <div class="treatment-card__body">
+              <div class="treatment-card__top">
+                <span class="treatment-card__index">01</span>
+                <span class="status-tag">Aus Studionamen · Details offen</span>
+              </div>
+              <h3 class="treatment-card__title">Nageldesign &amp; Maniküre</h3>
+              <p class="treatment-card__desc">
+                Präzise geformte Nägel, gepflegte Nagelhaut und stimmige Looks — von natürlich-zurückhaltend bis individuell gestaltet. Der konkrete Leistungsumfang wird nach Abstimmung mit dem Studio ergänzt.
+              </p>
+              <dl class="treatment-card__specs">
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Leistungsumfang</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Freigabe durch das Studio]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Behandlungsdauer</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Bestätigung]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Preisrahmen</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">Auf Anfrage / Nach Bestätigung</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Treatment 02 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img
+                src="src/assets/images/treatment-lashes.webp"
+                alt="Redaktionelles Symbolbild: Ruhige Nahaufnahme natürlich geschwungener Wimpern im weichen Tageslicht"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="treatment-card__img"
+              >
+              <span class="photo-caption-tag">Symbolbild</span>
+            </div>
+            <div class="treatment-card__body">
+              <div class="treatment-card__top">
+                <span class="treatment-card__index">02</span>
+                <span class="status-tag">Aus Studionamen · Details offen</span>
+              </div>
+              <h3 class="treatment-card__title">Wimpern-Behandlungen</h3>
+              <p class="treatment-card__desc">
+                Ausdrucksstarke und harmonisch abgestimmte Wimpern-Ästhetik für einen frischen Blick. Genaue Behandlungsmethoden, Auffüll-Intervalle und Pflegehinweise folgen nach Bestätigung durch das Studio.
+              </p>
+              <dl class="treatment-card__specs">
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Leistungsumfang</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Freigabe durch das Studio]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Behandlungsdauer</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Bestätigung]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Preisrahmen</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">Auf Anfrage / Nach Bestätigung</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Treatment 03 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img
+                src="src/assets/images/treatment-pedicure.webp"
+                alt="Redaktionelles Symbolbild: Helle Spa-Komposition aus gerollten Baumwolltüchern, Natursteinen und Keramikschale"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="treatment-card__img"
+              >
+              <span class="photo-caption-tag">Symbolbild</span>
+            </div>
+            <div class="treatment-card__body">
+              <div class="treatment-card__top">
+                <span class="treatment-card__index">03</span>
+                <span class="status-tag status-tag--neutral">Öffentlich erwähnt · Zur Prüfung</span>
+              </div>
+              <h3 class="treatment-card__title">Pediküre &amp; Fußpflege</h3>
+              <p class="treatment-card__desc">
+                In öffentlichen Einträgen wird Pediküre als möglicher Behandlungsbereich erwähnt. Verfügbarkeit, Ablauf und konkrete Pflegeoptionen werden vor einer offiziellen Veröffentlichung mit dem Studio abgestimmt.
+              </p>
+              <dl class="treatment-card__specs">
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Verfügbarkeit</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Durch das Studio zu bestätigen]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Behandlungsdauer</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Bestätigung]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Preisrahmen</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">Auf Anfrage / Nach Bestätigung</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Treatment 04 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img
+                src="src/assets/images/treatment-headspa.webp"
+                alt="Redaktionelles Symbolbild: Entspannende Spa-Atmosphäre mit schimmernder Wasserschale aus Travertin und weichen Waffelpiqué-Tüchern"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="treatment-card__img"
+              >
+              <span class="photo-caption-tag">Symbolbild</span>
+            </div>
+            <div class="treatment-card__body">
+              <div class="treatment-card__top">
+                <span class="treatment-card__index">04</span>
+                <span class="status-tag status-tag--neutral">Öffentlich erwähnt · Zur Prüfung</span>
+              </div>
+              <h3 class="treatment-card__title">Head-Spa-Erlebnis</h3>
+              <p class="treatment-card__desc">
+                Öffentliche Einträge weisen auf entspannende Head-Spa-Anwendungen hin. Details zum Ritual, den buchbaren Varianten sowie Dauer und Konditionen bleiben bis zur offiziellen Bestätigung als Platzhalter ausgewiesen.
+              </p>
+              <dl class="treatment-card__specs">
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Verfügbarkeit</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Durch das Studio zu bestätigen]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Behandlungsdauer</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">[Nach Bestätigung]</dd>
+                </div>
+                <div class="treatment-spec">
+                  <dt class="treatment-spec__key">Preisrahmen</dt>
+                  <dd class="treatment-spec__val treatment-spec__val--placeholder">Auf Anfrage / Nach Bestätigung</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="treatments__footer-bar reveal">
+          <p class="treatments__footer-copy">
+            <strong>Aktuelles Angebot direkt erfragen:</strong> Für verbindliche Auskünfte zu verfügbaren Behandlungen, freien Terminen und Preisen wenden Sie sich bitte direkt an das Studio.
+          </p>
+          <a
+            href="https://wa.me/4915201876084"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--secondary btn--sm"
+          >
+            Unverbindlich per WhatsApp fragen
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         C. PORTFOLIO GALLERY SECTION
+         ==================================================================== -->
+    <section class="gallery" id="galerie" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Portfolio · Demo-Galerie</span>
+            <h2 class="section-heading" id="gallery-heading">
+              Ästhetik bis ins <em>kleinste Detail</em>
+            </h2>
+            <p class="section-lead">
+              Ein hochwertiges Bildraster setzt spätere Originalaufnahmen von Nageldesigns, Wimpern-Ergebnissen und Studio-Details ruhig und wirkungsvoll in Szene.
+            </p>
+          </div>
+
+          <div class="gallery__filters" role="group" aria-label="Galerie nach Bereich filtern">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Alle</button>
+            <button type="button" class="filter-btn" data-filter="nails" aria-pressed="false">Nageldesign</button>
+            <button type="button" class="filter-btn" data-filter="lashes" aria-pressed="false">Wimpern</button>
+            <button type="button" class="filter-btn" data-filter="spa" aria-pressed="false">Studio &amp; Spa</button>
+          </div>
+        </div>
+
+        <p id="gallery-status" class="sr-only" aria-live="polite"></p>
+
+        <div class="gallery__grid">
+          <figure class="gallery-item reveal" data-category="nails">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-french.webp"
+              data-title="Feines Micro-French Design"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Arbeiten"
+              aria-label="Bild vergrößern: Feines Micro-French Design (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-french.webp"
+                alt="Redaktionelles Symbolbild: Hände mit präzisem Micro-French-Nageldesign auf elfenbeinfarbener Seide"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Nageldesign · Symbolbild</span>
+                  <span class="gallery-item__title">Feines Micro-French</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="lashes">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-lashes-calm.webp"
+              data-title="Sanfte Wimpern-Ruhe"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Arbeiten"
+              aria-label="Bild vergrößern: Sanfte Wimpern-Ruhe (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-lashes-calm.webp"
+                alt="Redaktionelles Symbolbild: Ruhige Porträtaufnahme mit sanft geschlossenen Augen und fein betonten Wimpern im Tageslicht"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Wimpern · Symbolbild</span>
+                  <span class="gallery-item__title">Sanfte Wimpern-Ruhe</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="nails">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-nude-gloss.webp"
+              data-title="Natürlicher Nude-Glanz"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Arbeiten"
+              aria-label="Bild vergrößern: Natürlicher Nude-Glanz (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-nude-gloss.webp"
+                alt="Redaktionelles Symbolbild: Gepflegte kurze ovale Nägel in zartem Perlmutt-Nude an einer Keramiktasse"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Nageldesign · Symbolbild</span>
+                  <span class="gallery-item__title">Natürlicher Nude-Glanz</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="spa">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-hygiene.webp"
+              data-title="Sorgfalt &amp; Hygiene am Arbeitsplatz"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Aufnahmen"
+              aria-label="Bild vergrößern: Sorgfalt und Hygiene am Arbeitsplatz (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-hygiene.webp"
+                alt="Redaktionelles Symbolbild: Ordentlich arrangierte Edelstahl-Maniküre-Instrumente, Glasfläschchen und helles Baumwolltuch auf Naturstein"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Studio · Symbolbild</span>
+                  <span class="gallery-item__title">Hygiene &amp; Präzision</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="lashes">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-lashes-detail.webp"
+              data-title="Natürliche Wimpern-Ästhetik"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Arbeiten"
+              aria-label="Bild vergrößern: Natürliche Wimpern-Ästhetik (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-lashes-detail.webp"
+                alt="Redaktionelles Symbolbild: Ruhige Detailaufnahme fein getrennter, natürlich geschwungener Wimpern"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Wimpern · Symbolbild</span>
+                  <span class="gallery-item__title">Natürlicher Schwung</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="spa">
+            <button
+              type="button"
+              class="gallery-item__trigger"
+              data-full="src/assets/images/gallery-spa-ritual.webp"
+              data-title="Ruhige Spa-Momente"
+              data-note="Redaktionelles Symbolbild · Platzhalter für eigene Studio-Aufnahmen"
+              aria-label="Bild vergrößern: Ruhige Spa-Momente (Symbolbild)"
+            >
+              <img
+                src="src/assets/images/gallery-spa-ritual.webp"
+                alt="Redaktionelles Symbolbild: Lichtdurchflutete Spa-Szene mit Wasserschale aus Naturstein und gefalteten Leinentüchern"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-item__img"
+              >
+              <div class="gallery-item__overlay">
+                <div>
+                  <span class="gallery-item__cat">Spa &amp; Ruhe · Symbolbild</span>
+                  <span class="gallery-item__title">Bewusste Auszeit</span>
+                </div>
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </figure>
+        </div>
+
+        <div class="notice-box gallery__footnote reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <polyline points="21 15 16 10 5 21"/>
+          </svg>
+          <div>
+            <strong>Hinweis zu den gezeigten Bildern:</strong> Alle Fotografien in dieser Demo sind eigens erzeugte, lizenzfreie <strong>Symbolbilder</strong> zur Veranschaulichung von Bildsprache und Raster. Es wurden keine Kundenfotos oder fremde Studioaufnahmen verwendet. Bei einer Umsetzung werden diese Motive 1:1 durch autorisierte Originalbilder aus dem Studio ersetzt.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         D. ABOUT THE STUDIO SECTION
+         ==================================================================== -->
+    <section class="about" id="studio" aria-labelledby="about-heading">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__media">
+            <img
+              src="src/assets/images/studio-atmosphere.webp"
+              alt="Redaktionelles Symbolbild: Helles, ruhiges Beauty-Studio mit cremefarbenen Wänden, Travertin-Arbeitsplatz und sanftem Tageslicht"
+              width="880"
+              height="1100"
+              loading="lazy"
+              decoding="async"
+              class="about__image"
+            >
+            <span class="photo-caption-tag">Symbolbild · Studio-Atmosphäre</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">Das Studio</span>
+          <h2 class="section-heading" id="about-heading">
+            Ein Ort für Sorgfalt, <em>Hygiene</em> und entspannte Momente
+          </h2>
+
+          <div class="about__text-group">
+            <p>
+              Ein Besuch im Nagel- und Beautystudio lebt von Vertrauen. Schon beim Eintreten zählt das Gefühl, in einem sauberen, ruhigen und freundlichen Umfeld willkommen zu sein — ohne Hektik und mit echter Aufmerksamkeit für jedes Detail.
+            </p>
+            <p>
+              In der Zeughausstraße 4 in Meschede stehen präzise Ausführung, sorgfältige Arbeitsabläufe und das Eingehen auf persönliche Vorstellungen im Mittelpunkt — damit das Ergebnis sowohl optisch als auch im Alltag überzeugt.
+            </p>
+          </div>
+
+          <div class="about__pillars">
+            <div>
+              <h3 class="about-pillar__title">Gelebte Hygiene</h3>
+              <p class="about-pillar__desc">Ordentliche Arbeitsplätze und ein hoher Anspruch an Sauberkeit schaffen Sicherheit bei jedem Termin.</p>
+            </div>
+            <div>
+              <h3 class="about-pillar__title">Blick fürs Detail</h3>
+              <p class="about-pillar__desc">Saubere Formen, harmonische Proportionen und sorgfältige Ausarbeitung statt schneller Routine.</p>
+            </div>
+            <div>
+              <h3 class="about-pillar__title">Persönliche Abstimmung</h3>
+              <p class="about-pillar__desc">Jeder Wunsch — ob dezent-natürlich oder ausdrucksstark — wird aufmerksam und freundlich begleitet.</p>
+            </div>
+            <div>
+              <h3 class="about-pillar__title">Angenehmes Ambiente</h3>
+              <p class="about-pillar__desc">Eine ruhige, einladende Studioatmosphäre, in der sich Pflege wie eine kleine Auszeit anfühlt.</p>
+            </div>
+          </div>
+
+          <div class="owner-placeholder" role="note">
+            <p class="owner-placeholder__title">Editierbarer Bereich · Nach Abstimmung mit der Inhaberin</p>
+            <p class="owner-placeholder__text">
+              Hier entsteht auf Wunsch eine authentische Vorstellung der Inhaberin oder des Teams, der persönlichen Arbeitsphilosophie sowie ausgewählter Studio-Besonderheiten — erst nach direkter Freigabe. In diesem Konzept werden bewusst keine Personenangaben, Werdegänge oder Zertifikate erfunden.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         E. REVIEWS / TRUST SECTION
+         ==================================================================== -->
+    <section class="trust" id="bewertungen" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Vertrauen &amp; Eindrücke</span>
+          <h2 class="section-heading" id="trust-heading">
+            Was Besucherinnen besonders <em>schätzen</em>
+          </h2>
+          <p class="section-lead">
+            Echte Kundenzufriedenheit ist das stärkste Qualitätsmerkmal eines lokalen Studios. Statt Zitate ohne Genehmigung zu kopieren oder zu erfinden, verweist dieses Konzept transparent auf die öffentlichen Bewertungen.
+          </p>
+        </div>
+
+        <div class="trust__grid">
+          <div class="trust__score-card reveal">
+            <span class="status-tag">Öffentlicher Bewertungsstand</span>
+            <div class="trust__rating-row" aria-label="Bewertung 5,0 von 5 Sternen">
+              <span class="trust__score">5,0</span>
+              <span class="trust__scale">/ 5</span>
+            </div>
+            <div class="trust__stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+            </div>
+            <p class="trust__meta">
+              Basierend auf rund <strong>40 öffentlichen Bewertungen</strong> zum Zeitpunkt der Recherche für Lady Nail &amp; Lashes in Meschede.
+            </p>
+            <div class="trust__source-cta">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Lady+Nail+%26+Lashes+Zeughausstra%C3%9Fe+4%2C+59872+Meschede"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary btn--full"
+              >
+                Originalbewertungen auf Google ansehen
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="trust__disclaimer">
+              Hinweis: Dieser Demo-Entwurf gibt keine einzelnen Rezensionstexte ohne Einwilligung wieder und enthält keine erfundenen Kundenstimmen.
+            </p>
+          </div>
+
+          <div class="trust__themes">
+            <article class="trust-theme reveal">
+              <span class="trust-theme__num">01</span>
+              <h3 class="trust-theme__title">Sorgfältige Sauberkeit</h3>
+              <p class="trust-theme__text">
+                In öffentlichen Rückmeldungen wird regelmäßig auf den hygienischen und gepflegten Gesamteindruck des Studios hingewiesen.
+              </p>
+            </article>
+
+            <article class="trust-theme reveal">
+              <span class="trust-theme__num">02</span>
+              <h3 class="trust-theme__title">Präzise Nageldesigns</h3>
+              <p class="trust-theme__text">
+                Besucherinnen betonen die exakte, ordentliche Umsetzung — sowohl bei dezenten Looks als auch bei individuellen Designs.
+              </p>
+            </article>
+
+            <article class="trust-theme reveal">
+              <span class="trust-theme__num">03</span>
+              <h3 class="trust-theme__title">Freundliche Betreuung</h3>
+              <p class="trust-theme__text">
+                Ein herzlicher, aufmerksamer Umgang und das Eingehen auf persönliche Vorlieben prägen den Besuch im Studio.
+              </p>
+            </article>
+
+            <article class="trust-theme reveal">
+              <span class="trust-theme__num">04</span>
+              <h3 class="trust-theme__title">Einladendes Ambiente</h3>
+              <p class="trust-theme__text">
+                Die angenehme Atmosphäre lädt dazu ein, kurz abzuschalten und sich rundum gut aufgehoben zu fühlen.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         G. APPOINTMENT CTA SECTION (DIRECT ENQUIRY — NO FAKE BOOKING)
+         ==================================================================== -->
+    <section class="appointment" id="termin" aria-labelledby="appointment-heading">
+      <div class="container appointment__inner reveal">
+        <span class="eyebrow">Persönliche Terminvereinbarung</span>
+        <h2 class="appointment__title" id="appointment-heading">
+          Wunschtermin einfach &amp; <em>direkt</em> anfragen
+        </h2>
+        <p class="appointment__text">
+          Termine werden persönlich vereinbart — schnell, unkompliziert und ohne Umwege. Schreiben Sie direkt per WhatsApp oder rufen Sie im Studio an, um Ihren passenden Termin abzustimmen.
+        </p>
+
+        <div class="appointment__actions">
+          <a
+            href="https://wa.me/4915201876084"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--rose"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Per WhatsApp anfragen
+          </a>
+          <a href="tel:+4915201876084" class="btn btn--outline-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            +49 1520 1876084 anrufen
+          </a>
+        </div>
+
+        <p class="appointment__note">
+          Hinweis: Dieses Konzept verzichtet bewusst auf ein simuliertes Buchungssystem und erhebt keine persönlichen Daten über Webformulare. Eine direkte Online-Terminbuchung ist im bestehenden öffentlichen Eintrag derzeit nicht aktiv — alle Anfragen erfolgen unmittelbar per Telefon oder WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         F. CONTACT & DIRECTIONS SECTION
+         ==================================================================== -->
+    <section class="contact" id="kontakt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Kontakt &amp; Standort</span>
+          <h2 class="section-heading" id="contact-heading">
+            Ihr Weg zu uns in <em>Meschede</em>
+          </h2>
+          <p class="section-lead">
+            Zentral gelegen in der Zeughausstraße 4. Alle direkten Kontaktwege und die Routenführung auf einen Blick.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Left Column: Direct Details & Opening Hours -->
+          <div class="contact-card reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-row__label">Adresse</span>
+                <div class="contact-row__value">
+                  <span>Zeughausstraße 4, 59872 Meschede</span>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-address-btn"
+                    data-copy="Zeughausstraße 4, 59872 Meschede"
+                    aria-label="Adresse in die Zwischenablage kopieren"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                    Kopieren
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__label">Telefon</span>
+                <div class="contact-row__value">
+                  <a href="tel:+4915201876084" class="contact-row__link">+49 1520 1876084</a>
+                  <a href="tel:+4915201876084" class="text-link">Direkt anrufen</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__label">WhatsApp</span>
+                <div class="contact-row__value">
+                  <a
+                    href="https://wa.me/4915201876084"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-row__link"
+                  >
+                    Nachricht an +49 1520 1876084
+                  </a>
+                  <a
+                    href="https://wa.me/4915201876084"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link"
+                  >
+                    Chat öffnen &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Opening Hours (Explicitly marked for owner confirmation) -->
+            <div class="hours-block" id="oeffnungszeiten">
+              <div class="hours-block__head">
+                <h3 class="hours-block__title">Öffnungszeiten</h3>
+                <span class="status-tag">Zur Bestätigung durch das Studio</span>
+              </div>
+
+              <table class="hours-table" aria-label="Vorläufige Struktur der Öffnungszeiten">
+                <tbody>
+                  <tr>
+                    <th scope="row">Montag – Freitag</th>
+                    <td>[Zeiten nach Bestätigung]</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Samstag</th>
+                    <td>[Zeiten nach Bestätigung]</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Sonntag</th>
+                    <td>[Zeiten nach Bestätigung]</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <p class="hours-block__note">
+                Die verbindlichen Öffnungszeiten wurden bislang nicht durch das Studio bestätigt und sind hier bewusst als Platzhalter dargestellt. Bitte erfragen Sie aktuelle Verfügbarkeiten direkt telefonisch oder per WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Privacy-First Architectural Location Card -->
+          <div class="location-card reveal">
+            <div class="location-card__graphic">
+              <svg
+                class="location-card__svg"
+                viewBox="0 0 640 440"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Stilisierte Standort-Illustration für die Zeughausstraße 4 in 59872 Meschede"
+              >
+                <rect width="640" height="440" fill="#EFE9E0"/>
+                <!-- Architectural subtle street motif -->
+                <path d="M-20 110 C 140 95, 290 135, 660 88" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+                <path d="M-20 285 C 180 265, 360 310, 660 270" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+                <path d="M175 -20 L 210 460" stroke="#FFFFFF" stroke-width="12"/>
+                <path d="M435 -20 L 395 460" stroke="#FFFFFF" stroke-width="14"/>
+                <path d="M298 112 L 328 286" stroke="#E8D5D1" stroke-width="10" stroke-linecap="round"/>
+                <!-- Subtle topographic / city blocks -->
+                <rect x="232" y="138" width="54" height="46" rx="2" fill="#E6DDD1"/>
+                <rect x="344" y="148" width="66" height="58" rx="2" fill="#E6DDD1"/>
+                <rect x="228" y="210" width="62" height="52" rx="2" fill="#E6DDD1"/>
+                <rect x="348" y="226" width="52" height="40" rx="2" fill="#E6DDD1"/>
+                <rect x="92" y="140" width="68" height="84" rx="2" fill="#E9E1D6"/>
+                <rect x="458" y="128" width="88" height="72" rx="2" fill="#E9E1D6"/>
+                <!-- Subtle decorative river curve (Ruhr / Henne motif) -->
+                <path d="M-10 385 C 160 355, 390 405, 650 350" stroke="#DCE2E4" stroke-width="22" stroke-linecap="round" opacity="0.65"/>
+                <!-- Location Pin at Zeughausstraße 4 -->
+                <circle cx="315" cy="196" r="46" fill="#E8D5D1" opacity="0.5"/>
+                <circle cx="315" cy="196" r="24" fill="#B98787" opacity="0.32"/>
+                <path d="M315 162 C 300 162, 289 173, 289 188 C 289 207, 315 230, 315 230 C 315 230, 341 207, 341 188 C 341 173, 330 162, 315 162 Z" fill="#352A28"/>
+                <circle cx="315" cy="187" r="7" fill="#F8F5F0"/>
+                <!-- Editorial Label -->
+                <rect x="196" y="246" width="238" height="44" rx="2" fill="#FFFFFF" stroke="#352A28" stroke-opacity="0.14"/>
+                <text x="315" y="265" text-anchor="middle" fill="#352A28" font-family="Georgia, serif" font-size="14">Lady Nail &amp; Lashes</text>
+                <text x="315" y="281" text-anchor="middle" fill="#70605C" font-family="sans-serif" font-size="10.5" letter-spacing="0.8">ZEUGHAUSSTRASSE 4 · MESCHEDE</text>
+              </svg>
+              <span class="photo-caption-tag">Standort-Illustration · Kein Kartentracking</span>
+            </div>
+
+            <div class="location-card__body">
+              <h3 class="location-card__title">Anfahrt &amp; Navigation</h3>
+              <p class="location-card__address">
+                <strong>Lady Nail &amp; Lashes</strong><br>
+                Zeughausstraße 4<br>
+                59872 Meschede, Deutschland
+              </p>
+
+              <div class="location-card__actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Zeughausstra%C3%9Fe+4%2C+59872+Meschede"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  Route in Google Maps öffnen
+                </a>
+                <a href="tel:+4915201876084" class="btn btn--secondary">Anrufen</a>
+              </div>
+
+              <p class="location-card__privacy">
+                Datenschutzfreundlich umgesetzt: Es wird keine externe Karte vorab geladen. Erst beim Klick auf den Button öffnen Sie Google Maps in einem neuen Tab.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       SITE FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#top" class="brand" aria-label="Lady Nail &amp; Lashes – Nach oben">
+            <span class="brand__monogram" aria-hidden="true">L</span>
+            <span class="brand__text">
+              <span class="brand__name">Lady Nail &amp; Lashes</span>
+              <span class="brand__sub">Meschede</span>
+            </span>
+          </a>
+          <p class="footer__note">
+            Unabhängige Website-Konzeptdemonstration für Lady Nail &amp; Lashes in Meschede. Dieses Projekt wurde nicht vom Unternehmen beauftragt und dient ausschließlich der unverbindlichen Gestaltungsvorschau.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Bereiche</h2>
+          <ul class="footer__links">
+            <li><a href="#behandlungen">Behandlungen</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#studio">Das Studio</a></li>
+            <li><a href="#bewertungen">Bewertungen</a></li>
+            <li><a href="#termin">Termin anfragen</a></li>
+            <li><a href="#kontakt">Kontakt &amp; Anfahrt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Direktkontakt</h2>
+          <ul class="footer__links">
+            <li>Zeughausstraße 4, 59872 Meschede</li>
+            <li><a href="tel:+4915201876084">Tel.: +49 1520 1876084</a></li>
+            <li>
+              <a href="https://wa.me/4915201876084" target="_blank" rel="noopener noreferrer">
+                WhatsApp-Anfrage öffnen
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Zeughausstra%C3%9Fe+4%2C+59872+Meschede"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google Maps Route
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span id="footer-year">2026</span> Konzeptvorschau (Demo — nicht indexiert, keine Cookies, kein Tracking).</span>
+        <div class="footer__legal">
+          <a href="impressum.html">Impressum (Platzhalter)</a>
+          <a href="datenschutz.html">Datenschutz (Entwurf)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Gallery Lightbox Dialog -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    aria-hidden="true"
+  >
+    <div class="lightbox__dialog">
+      <div class="lightbox__toolbar">
+        <span class="lightbox__counter" id="lightbox-counter">1 / 6</span>
+        <div class="lightbox__controls">
+          <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Vorheriges Bild">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Nächstes Bild">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+          <button type="button" class="lightbox__btn" id="lightbox-close" aria-label="Vollbildansicht schließen">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox__stage">
+        <img src="" alt="" id="lightbox-image" class="lightbox__image">
+      </div>
+
+      <div class="lightbox__caption">
+        <h3 class="lightbox__title" id="lightbox-title"></h3>
+        <span class="lightbox__note" id="lightbox-note"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Polite Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="src/scripts/main.js" defer></script>
+</body>
+</html>

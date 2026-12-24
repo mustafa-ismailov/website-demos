@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Lady Nail &amp; Lashes Monogram">
+  <rect width="64" height="64" rx="10" fill="#352A28"/>
+  <rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="#E8D5D1" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#F8F5F0" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" letter-spacing="1">L</text>
+  <circle cx="44" cy="43" r="2.2" fill="#B98787"/>
+</svg>
