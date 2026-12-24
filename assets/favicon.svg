@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eed8a1"/>
+      <stop offset="50%" stop-color="#c5a059"/>
+      <stop offset="100%" stop-color="#8a6727"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1c20"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="url(#bgGrad)" stroke="#c5a059" stroke-width="2.5"/>
+  <!-- Decorative barber pole ribbon accent -->
+  <path d="M12 25 L88 25" stroke="#c5a059" stroke-width="1" stroke-opacity="0.3"/>
+  <path d="M12 75 L88 75" stroke="#c5a059" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- R3 Monogram -->
+  <text x="36" y="58" font-family="'Cinzel', 'Playfair Display', 'Georgia', serif" font-size="34" font-weight="700" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="1">R</text>
+  <text x="64" y="58" font-family="'Cinzel', 'Playfair Display', 'Georgia', serif" font-size="30" font-weight="700" fill="#f5f2eb" text-anchor="middle">3</text>
+  <!-- Stylized Barber Blade / Scissor accent -->
+  <circle cx="50" cy="71" r="3" fill="#c5a059"/>
+  <path d="M40 71 L60 71" stroke="#c5a059" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
